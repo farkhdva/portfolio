@@ -1,0 +1,194 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.container{
+    width: 1280px;
+    margin: 0 auto;
+}
+.section_title{
+    text-align: center;
+    font-size: 30px;
+    padding: 50px 0px 30px 0px;
+}
+.fa-facebook{
+    color: white;
+    display: block;
+    font-size: 25px;
+}
+.fa-github{
+    color: white;
+    display: block;
+    margin-left: 10px;
+    font-size: 25px;
+}
+.fa-at{
+    color: white;
+    display: block;
+    margin-left: 10px;
+    font-size: 25px;
+}
+
+/* header */
+header{
+    background-color: black;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 0px;
+}
+nav h3{
+    color: white;
+}
+nav li{
+    display: inline-block;
+    margin: 0px 25px;
+}
+nav li a{
+    color: white;
+    font-weight: bold;    
+}
+/* hero */
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 60vh;
+}
+.hero-content{
+    color: white;
+    flex: 1;
+}
+.hero-content > h1{
+    font-size: 50px;
+    margin: 10px 0px;
+}
+.btn{
+    display:block;
+    background-color: rgb(100, 100, 100);
+    padding: 10px 25px;
+    margin: 10px 0px;
+    border-radius: 20px;
+    border: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.btn > a{
+    color: white;
+    text-decoration: none;
+}
+.hero-img>img{
+    width: 300px;
+    height: 300px;
+    border-radius: 200px;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+
+/* about me */
+.about{
+    display: grid;
+    grid-template-columns: auto auto;
+    column-gap: 120px;
+    align-items: center;
+}
+
+.my_data> h2{
+    margin-bottom: 15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(63, 63, 63);
+}
+.my_data > p{
+    padding: 10px 0x;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.my_img{
+    width: 500px;
+}
+.my_img img{
+    width: 100%;
+}
+/* SKILLS */
+.skill-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.skills{
+    width: 500px;
+    margin-bottom: 20px;
+}
+.skill-name{
+    display: flex;
+    justify-content: space-between;
+
+}
+.line-box{
+    width: 100%;
+    height: 15px;
+    background-color: gray;
+    border-radius: 10px;
+}
+.line{
+    width: 80%;
+    height: 15px;
+    background-color: black;
+    border-radius: 10px;
+}
+.html{
+    width: 85%;
+}
+.css{
+    width: 90%;
+}
+.js{
+    width: 50%;
+}
+.python{
+    width: 70%;
+}
+
+/* contact */
+#contact{
+    background-color: black;
+    color: white;
+}
+.contact{
+    max-width: 450px;
+    margin: 0 auto;
+}
+.contact_form input{
+    width: 100%;
+    height: 40px;
+    padding: 5px 15px;
+    margin-bottom: 20px;
+}
+.contact_form textarea{
+    width: 100%;
+    height: 150px;
+    padding: 5px 15px;
+    margin-bottom: 20px;
+}
+.contact_form button{
+    width: 100%;
+    height: 40px;
+    margin-bottom: 100px;
+    background-color: rgb(163, 163, 163);
+    border-radius: 5px;
+}
+.contact_form p{
+    text-align: center;
+    color: rgb(145, 145, 145);
+}
